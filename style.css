@@ -1,0 +1,327 @@
+.tepaa{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+.yzvong{
+    display: flex;
+    align-items: center;
+}
+.abou{
+    margin-left: 20px;
+}
+.cont{
+    margin-left: 20px;
+}
+.logg1{
+    margin-left: 20px;
+    border: 1px solid green;
+    border-radius: 4px;
+    padding: 3px;
+}
+.regg1{
+    margin-left: 30px;
+    border: 1px solid green;
+    border-radius: 4px;
+    align-items: center;
+    padding: 3px;
+    background-color: rgb(52, 250, 3);
+}
+.tepaq1{
+    display: flex;
+}
+.sagen{
+    color: tomato;
+}
+
+.rsm1{
+    width: 550px;
+    
+}
+.chpyzv1{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+
+}
+.yzvs1{
+    margin-top: 100px;
+    
+}
+.bsyzv{
+    font-size: x-large;
+    
+}
+.kchyzv{
+    font-size: 12px;
+}
+.knopk{
+    margin-top: 20px;
+    border: 1px solid green;
+    background-color: yellowgreen;
+    border-radius: 4px;
+    padding: 10px;
+    margin-right: 160px;
+    color: aliceblue;
+}
+
+.pref{
+    text-align: 20px;
+    width: 100px;
+    margin: 1000px;
+}
+.log{
+    display: flex;
+    justify-content: space-around;
+}
+.rang{
+    background-color: burlywood;
+    height: 600px;
+    
+
+}
+
+.yozuv {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 18px;
+    color: #333;
+}
+
+.whatwedo {
+    background-color: #f6f9f7;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    width: 250px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #62ba46;
+}
+
+.card h3 {
+font-size: 18px;
+margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #62ba46;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.stat h2 {
+    font-size: 28px;
+    color: #62ba46;
+    margin-bottom: 5px;
+}
+
+.stat p {
+font-size: 14px;
+    color: #333;
+}
+.portfolio {
+    padding: 80px 60px;
+    background-color: #fff;
+    text-align: center;
+}
+.portfolio h4 {
+    color: #00b36b;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.portfolio h2 {
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 50px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    justify-content: center;
+}
+
+.portfolio-item {
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: auto;
+    border-bottom: 3px solid #00b36b;
+}
+
+.portfolio-item h3 {
+    font-size: 18px;
+    margin: 15px 10px;
+    color: #222;
+}
+
+.portfolio-item p {
+    font-size: 14px;
+    color: #555;
+    padding:  15px 20px;
+    line-height: 1.5;
+}
+
+.testim {
+    text-align: center;
+    background-color: #f6f9f7;
+    padding: 60px 0;
+}
+
+.testim-title {
+    color: tomato;
+    margin-bottom: 10px;
+}
+
+.testim-sub {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.testim-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.testim-card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.testim-card p {
+    font-size: 13px;
+    color: #171815;
+}
+.testim-card h4 {
+    color: rgb(31, 34, 25);
+    margin-top: 10px;
+}
+.role {
+    font-size: 12px;
+    color: #666;
+}
+.subs {
+    text-align: center;
+    background-color: burlywood;
+    padding: 60px 0;
+}
+.subs-title {
+    color: tomato;
+}
+.subs-text {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.subs-box {
+    margin-top: 20px;
+}
+.subs-input {
+    padding: 8px;
+    border: 1px solid green;
+    border-radius: 4px;
+}
+
+.subs-btn {
+    padding: 9px 15px;
+    border: none;
+    background-color: rgb(2, 2, 2);
+    border-radius: 4px;
+    color: white;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.subs-btn:hover {
+    background-color: rgb(255, 1, 1);
+}
+
+.foot {
+    background-color: #0b9624;
+    color: rgb(0, 0, 0);
+    padding: 40px 20px;
+    text-align: center;
+}
+.foot-box {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.foot h3 {
+    color: rgb(0, 0, 0);
+}
+.foot p {
+    font-size: 13px;
+}
+.copy {
+font-size: 12px;
+    color: #000000;
+}
+.testimonials {
+    text-align: center;
+    padding: 80px 10%;
+    background: #f7f9fb;
+}
+.testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #00c37a;
+    box-shadow: 0 0 15px rgba(0,195,122,0.3);
+    margin-bottom: 20px;
+    transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
